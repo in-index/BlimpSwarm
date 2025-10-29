@@ -1,10 +1,20 @@
 ##### Insert your robot's MAC ADDRESS here ####
 ## (you can get it by running your arduino and looking at the serial monitor for your flying drone) ##
 
-robot_macs = []#["34:85:18:91:bc:94","34:85:18:91:c1:2c"]
+robot_macs = ["34:85:18:ab:fe:68"]
 tensile_masters = ["34:85:18:91:bc:94"]
 tensile_followers = ["34:85:18:91:bd:b0","dc:da:0c:57:ad:a4"]
 defender_macs = []
+
+#Z:30:30:f9:34:64:94
+#BAllony/Lucas = 30:30:f9:34:77:30
+#52 = 34:85:18:91:24:f0 
+#Trevor = 34:85:18:ac:c2:6c
+#Jake = 34:85:18:91:cf:40
+#BAI = 34:85:18:ab:ef:e8
+#48:27:E2:E6:E6:D4 ==NUKE
+#Bicopter = "34:85:18:ab:fe:68"
+#["34:85:18:91:bc:94","34:85:18:91:c1:2c"]
 
 ROBOT_MACS = [str.lower(robot) for robot in robot_macs]
 TENSILE_MASTER = [str.lower(robot) for robot in tensile_masters]

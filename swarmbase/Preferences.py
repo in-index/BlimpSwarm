@@ -31,8 +31,8 @@ preferences = {
 		{"data_type": DataType_Float, "key": "lx", "value": 0.1},
         
 		# A-matrix adjustments for the servo
-		{"data_type": DataType_Float, "key": "servoRange", "value": 360}, # Range of values for the servo
-		{"data_type": DataType_Float, "key": "servoBeta", "value": 180}, # Initial point of the value
+		{"data_type": DataType_Float, "key": "servoRange", "value": 180}, # Range of values for the servo
+		{"data_type": DataType_Float, "key": "servoBeta", "value": 90}, # Initial point of the value
 		{"data_type": DataType_Float, "key": "servo_move_min", "value": 0},
 		{"data_type": DataType_Float, "key": "botZlim", "value": -1},
 		{"data_type": DataType_Float, "key": "pitchOffset", "value": 0},
